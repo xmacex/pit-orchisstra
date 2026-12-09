@@ -12,22 +12,22 @@ This is a sequencer script inspired by the game of snake. Each snake can turn le
 There are no prerequisites other than a monome norns. This script supports [nb](https://llllllll.co/t/n-b-et-al-v0-1/60374) which you can use to download and install diffrent nb voices to use with the snakes if you get tired of using the built-in rudiments synthesizer. This script supports typing keyboard controls and monome grid controls.  
 
 # NORNS CONTROLS  
-__selected snake__:  
-E1: select snake  
-E2: speed  
-E3: turn snake  
-K2: toggle food view / snake view  
-K3: cycle snake behaviors  
+__selected snake__:
+E1: select snake
+E2: speed
+E3: turn snake
+K2: toggle food view / snake view
+K3: cycle snake behaviors
 
-__food view__:  
-E2: ← down, → up  
-E3: ← left, → right  
-K3: place/destroy food  
-if two player mode is on  
-E2 turns next snake (+1)  
+__food view__:
+E2: ← down, → up
+E3: ← left, → right
+K3: place/destroy food
+if two player mode is on
+E2 turns next snake (+1)
 
-__slithering behaviors__:  
-1 none: turn with ENC3 only  
+__slithering behaviors__:
+1 none: turn with ENC3 only
 2 random: random snake turn (whimsy)  
 3 wander: turn towards closest food  
 4 sequence: seek food in order placed  
@@ -35,8 +35,8 @@ __slithering behaviors__:
 # GRID CONTROLS  
 poke the grid to place/destroy food!  
 
-# KEYBOARD CONTROLS  
-__select snake, select view__:  
+# KEYBOARD CONTROLS
+__select snake, select view__:
 1   select snake 1  
 2   select snake 2  
 3   select snake 3  
@@ -58,11 +58,11 @@ SHIFT + W   increase snake transpose
 SHIFT + A   decrease max length (kill snake to decrease length)  
 SHIFT + S   decrease snake transpose  
 SHIFT + D   increase max length  
-U    toggle randomSpawn  
-I    decrease spawnY (move up)  
-J    decrease spawnX (move left)  
-K    increase spawnY (move down)  
-L    increase spawnX (move right)  
+U    toggle randomSpawn
+I    decrease spawnY (move up)
+J    decrease spawnX (move left)
+K    increase spawnY (move down)
+L    increase spawnX (move right)
 
 __food view__:  
 W   move up  
@@ -84,26 +84,26 @@ C   decrement scale (-1)
 V   increment scale (+1)  
 /   toggle two player mode  
 
-# GAMEPAD CONTROLS  
-__selected snake controls__:  
-←   turn left  
-→   turn right  
-↑   increase speed  
-↓   decrease speed  
-A   toggle food view / snake view  
-B   cycle snake behaviors  
-SELECT   cycle selected snake  
-START    toggle slithering (TURN ON/OFF THE SNAKE)  
+# GAMEPAD CONTROLS
+__selected snake controls__:
+←   turn left
+→   turn right
+↑   increase speed
+↓   decrease speed
+A   toggle food view / snake view
+B   cycle snake behaviors
+SELECT   cycle selected snake
+START    toggle slithering (TURN ON/OFF THE SNAKE)
 
-__food view__:  
-↑   move up  
-←   move left  
-→   move right  
-↓   move down  
-A   toggle food view / snake view  
-B   place/destroy food  
-SELECT   cycle selected snake  
-START    toggle slithering (TURN ON/OFF THE SNAKE)  
+__food view__:
+↑   move up
+←   move left
+→   move right
+↓   move down
+A   toggle food view / snake view
+B   place/destroy food
+SELECT   cycle selected snake
+START    toggle slithering (TURN ON/OFF THE SNAKE)
 
 # SNAKE PARAMETERS:  
 | Parameter | Description |
